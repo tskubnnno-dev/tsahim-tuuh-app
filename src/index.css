@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Bad Script", "Cormorant Garamond", cursive;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-atlas-black: #000000;
+  --color-atlas-charcoal: #252525;
+  --color-atlas-charcoal-deep: #141414;
+  --color-atlas-charcoal-soft: #1d1d1d;
+  --color-atlas-gold: #d4a85a;
+  --color-atlas-gold-bright: #f2d58e;
+  --color-atlas-gold-copper: #a86f3b;
+  --color-atlas-gold-dark: #6d4727;
+  --color-atlas-text: #f5f2eb;
+  --color-atlas-muted: #9c968b;
+}
+
+@layer base {
+  html, body {
+    background-color: #000000;
+    color: #f5f2eb;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #d4a85a;
+  }
+}
+
+.gold-text-gradient {
+  background: linear-gradient(120deg, #b87a42 0%, #e7c478 48%, #f6e0a4 68%, #b97d42 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-hairline {
+  border-color: rgba(212, 168, 90, 0.28);
+}
+
+.gold-glow {
+  filter: drop-shadow(0 0 10px rgba(232, 194, 108, 0.42));
+}
+
+.gold-glow-subtle {
+  filter: drop-shadow(0 0 6px rgba(212, 168, 90, 0.22));
+}
+
+.atlas-scrollbar::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-track {
+  background: #121212;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 168, 90, 0.35);
+  border-radius: 9999px;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 194, 108, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

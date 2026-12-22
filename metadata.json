@@ -1,0 +1,6 @@
+{
+  "name": "ЦАХИМ ТҮҮХ",
+  "description": "Монгол Улсын 21 аймаг, 330 сум, түүхэн хүмүүс, археологийн олдвор болон дэлхийн түүхийг нэгтгэсэн интерактив түүхэн атлас.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
